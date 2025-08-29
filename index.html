@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        .logo{
+            background-color: black;
+            color: white;
+            height: 10vh;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 100px;
+            font-size: x-large;
+        }
+        .hero{
+            display: flex;
+            gap: 30px;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            background-color: blue;
+            height: 90vh;
+
+        }
+        .hero h1{
+            font-size: 50px;
+        }
+        .hero p{
+            font-size: x-large;
+        }
+        .hero button{
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            border: white solid;
+        }
+        .aboutme{
+            display: flex;
+            gap: 30px;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: black;
+            background-color: white;
+
+        }
+        .aboutme h1{
+            padding: 20px;
+            font-size: 50px;
+        }
+        .aboutme p{
+            font-size: x-large;
+            margin-right: 20px;
+            margin-left: 20px;
+        }
+        .cards-container{
+            justify-content: center;
+            align-content: space-evenly;
+            gap: 60px;
+            display: flex;
+            flex-direction: row;
+        }
+        .card{
+            height: 200px;
+            width: 200px;
+            border: solid black;
+            
+
+        }
+
+    </style>
+    <title>Arun kumar | Web designer</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Arun Kumar</div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Hi , I am Arun Kumar</h1>
+            <p>Creative web designer & UI/UX Enthusiast</p>
+            <button class="work">View my work</button>
+        </section>
+
+        <section class="aboutme">
+            <h1>About Me</h1>
+            <p>I'm a passionate web designer with over 5 years of experience creating beautiful, user-centered websites. I blend creativity with functionality to deliver stunning digital experiences.</p>
+            <p>My expertise includes UI/UX design, responsive layouts, and interactive web solutions using modern tools and best practices.</p>
+            <br>
+            
+        </section>
+
+        <section class="portfolio">
+            <h1>My Portfolio</h1>
+            <div class="cards-container">
+                <div class="card">
+                    <h1>E-Commerce Site</h1>
+
+                </div>
+                <div class="card">
+                    <h1>E-Commerce Site</h1>
+
+                </div>
+                <div class="card">
+                    <h1>E-Commerce Site</h1>
+
+                </div>
+
+
+
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>
